@@ -1,0 +1,31 @@
+.drag-container {
+  height: 50px;
+  display: flex;
+  gap: 20px;
+}
+
+.drag-target {
+  display: flex;
+  padding: 5px;
+  align-items: center;
+}
+
+.pink {
+  background: #eb94e3;
+}
+
+.yellow {
+  background: #e9eb94;
+}
+
+.blue {
+  background: #94c1eb;
+}
+
+.green {
+  background: #98de95;
+}
+
+.purple {
+  background: #c195de;
+}
